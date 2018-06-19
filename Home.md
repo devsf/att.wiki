@@ -1,4 +1,4 @@
-# ATT (Automatic Testing Tool) Wiki
+# Automatic Testing Tool (ATT) Wiki
 
 ## Improvements
 * update Java version
